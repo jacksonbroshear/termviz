@@ -107,3 +107,7 @@ Most modes need a reasonably large window. `wargames` wants at least 90 × 26, a
 
 - With Bluetooth headphones the picture can lead the sound slightly, because the audio reaches your ears later than it reaches the visualizer.
 - macOS only. The capture code is specific to Core Audio.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
