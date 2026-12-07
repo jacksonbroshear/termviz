@@ -1,8 +1,10 @@
 # termviz
 
-A music visualizer that runs in your terminal and reacts to whatever your Mac is playing. No loopback driver, no virtual audio device: it captures system audio directly.
+A retro scifi movie themed music visualizer that runs in your terminal and reacts to whatever your Mac is playing. No loopback driver, no virtual audio device: it captures system audio directly.
 
 It has twelve modes, from plain spectrum bars to displays styled after the computer screens in old films and the classic Winamp visualizers.
+
+Movies include: Alien, Jurassic Park, War Games, Escape from New York, Blade Runner, and Star Wars.
 
 ![termviz cycling through its modes](docs/demo.gif)
 
